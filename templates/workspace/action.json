@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "action_id": "",
+  "work_id": "",
+  "supersedes": null,
+  "proposal": {
+    "at": null,
+    "action": "",
+    "steps": [],
+    "preconditions": {},
+    "evidence_refs": []
+  },
+  "decision": {
+    "status": "pending",
+    "by": null,
+    "at": null,
+    "source_ref": null,
+    "accepted_wording": null,
+    "reason": null
+  },
+  "claim": {
+    "status": "unclaimed",
+    "owner": null,
+    "claimed_at": null,
+    "expires_at": null,
+    "claim_ref": null,
+    "verified_preconditions": {},
+    "evidence_refs": []
+  },
+  "records": [],
+  "reconciliations": []
+}

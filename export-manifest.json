@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "files": [
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "export-manifest.json",
+    "methods/evidence-and-decisions.md",
+    "methods/follow-through.md",
+    "methods/learning-and-sync.md",
+    "modules/support/SKILL.md",
+    "scripts/export_check.py",
+    "scripts/runtime.py",
+    "scripts/setup.py",
+    "scripts/sync.py",
+    "skills/work-methods/SKILL.md",
+    "skills/work-review/SKILL.md",
+    "skills/work-setup/SKILL.md",
+    "templates/workspace/AGENTS.fragment.md",
+    "templates/workspace/action.json",
+    "templates/workspace/decision.json",
+    "templates/workspace/pending.md",
+    "templates/workspace/profile.json",
+    "templates/workspace/run.md",
+    "templates/workspace/sources.json",
+    "tests/test_export.py",
+    "tests/test_setup.py",
+    "tests/test_sync.py"
+  ],
+  "author_emails": [
+    "72357035+thebgcs@users.noreply.github.com"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "sources": [
+    {"capability": "issues", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "team_communication", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "customer_conversations", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "observability", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "code", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "documentation", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "calendar", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null},
+    {"capability": "local_history", "location": null, "status": "unconfigured", "last_verified": null, "permitted_operations": ["read"], "credential_ref": null}
+  ]
+}

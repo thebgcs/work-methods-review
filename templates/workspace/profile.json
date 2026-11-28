@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "workspace_id": "",
+  "role": "",
+  "responsibilities": [],
+  "timezone": "UTC",
+  "review_cadence": {"daily": "on request", "weekly": "on request"},
+  "enabled_modules": [],
+  "agent_tools": ["codex"],
+  "authority": {"external_actions": "Use explicit task authorization; prepare exact content for missing decisions", "sending": "user"},
+  "learning_threshold": 2
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "",
+  "work_id": null,
+  "action_id": null,
+  "supersedes": null,
+  "at": null,
+  "proposed_action": "",
+  "accepted_wording": null,
+  "decision": "",
+  "classification": "one-off",
+  "evidence_refs": [],
+  "candidate_id": null,
+  "promotion_state": "local",
+  "rule": null
+}
